@@ -82,7 +82,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Againstgravity Domain Security](https://apis.io/security/againstgravity/againstgravity-domain-security/)
+- [Against Gravity Domain Security](https://apis.io/security/againstgravity/againstgravity-domain-security/)
 
 ## Where to find this API
 
